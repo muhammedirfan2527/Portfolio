@@ -1,0 +1,75 @@
+.resume-section {
+  padding: 60px 20px;
+  background-color: #0c0f16;
+  color: white;
+  text-align: center;
+}
+
+.resume-title {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  color: #00ff84;
+}
+
+.resume-subtitle {
+  color: #bbb;
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.resume-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.resume-column {
+  flex: 1;
+  min-width: 280px;
+  max-width: 500px;
+  text-align: left;
+}
+
+.column-title {
+  font-size: 1.5rem;
+  color: #00ff84;
+  margin-bottom: 15px;
+}
+
+.resume-item {
+  background: #1a1f2b;
+  padding: 15px;
+  border-left: 4px solid #00ff84;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.resume-item h4 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.resume-year {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.resume-download {
+  margin-top: 30px;
+}
+
+.resume-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #00ff84;
+  color: #0c0f16;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  background: #00cc6a;
+}
