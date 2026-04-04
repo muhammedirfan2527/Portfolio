@@ -5,8 +5,6 @@ import image from '../assets/PXL_20240310_120051223-removebg-preview.png'
 const Hero = () => {
   const handleEmailClick = () => {
   const email = "irfanchaneliparambil@gmail.com";
-  const subject = "Hello Irfan";
-  const body = "I would like to connect with you.";
 
   const isMobile = /Mobi|Android/i.test(navigator.userAgent);
 
